@@ -1,3 +1,3 @@
 # tmpbox の wiki ページ
 
-- [要件](spec/requirements.md)
+- [要件](requirements)
